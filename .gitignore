@@ -1,0 +1,15 @@
+.vs/
+Library/
+Logs/
+Temp/
+Obj/
+Build/
+Builds/
+UserSettings/
+
+*.csproj
+*.sln
+*.user
+*.db-shm
+*.db-wal
+*.VC.db
